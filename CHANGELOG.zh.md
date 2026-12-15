@@ -10,6 +10,12 @@
 <img alt="DayBar AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v4.4.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.4.0)
+
+1. feat: 在帮助菜单中添加打开「日历」和「提醒事项」的菜单项。
+2. feat: 在菜单栏日历下方显示年度进度。
+3. fix: 修复重新打开子菜单时，月份事件无法保持显示的问题。
+
 ## [v4.3.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.3.0)
 
 1. style: 优化窗口样式

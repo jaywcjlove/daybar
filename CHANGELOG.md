@@ -10,6 +10,12 @@ Changelog
 <img alt="DayBar AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v4.4.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.4.0)
+
+1. feat: add Help menu items to open Calendar and Reminders.
+2. feat: show year progress under the menu bar calendar.
+3. fix: keep month events visible when the submenu is reopened.
+
 ## [v4.3.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.3.0)
 
 1. style: optimize window styles.
