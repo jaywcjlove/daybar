@@ -10,6 +10,10 @@
 <img alt="DayBar AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v4.3.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.3.0)
+
+1. style: 优化窗口样式
+
 ## [v4.2.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.2.0)
 
 1. fix: 修复菜单栏按钮图标出现时抖动问题

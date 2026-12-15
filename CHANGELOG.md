@@ -10,6 +10,10 @@ Changelog
 <img alt="DayBar AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v4.3.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.3.0)
+
+1. style: optimize window styles.
+
 ## [v4.2.0](https://github.com/jaywcjlove/daybar/releases/tag/v4.2.0)
 
 1. fix: Fix jitter on appearance of menu bar button icons.
